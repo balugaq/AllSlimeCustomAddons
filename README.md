@@ -98,6 +98,8 @@
 
   - 猫娘科技 - NEKO_TECH - 在QQ群 [118591355](https://qm.qq.com/q/qXXmhtFWVy) 中群文件，需自行下载
 
+  - 星眠科技 - xingmian - 在QQ群 [985241606](https://qm.qq.com/q/1furIGAaz6) 中群文件，需自行下载
+
 # SC 附属
 
   - [海曼科技院2 - HaimanTech2](https://github.com/haiman233/HaimanTech2)
