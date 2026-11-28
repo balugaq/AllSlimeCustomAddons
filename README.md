@@ -100,6 +100,8 @@
 
   - 星眠科技 - xingmian - 在QQ群 [985241606](https://qm.qq.com/q/1furIGAaz6) 中群文件，需自行下载
 
+  - 静默造物 - rsc - 在QQ群 [866125701](https://qm.qq.com/q/97KrJNHU0U) 中群文件，需自行下载
+
 # SC 附属
 
   - [海曼科技院2 - HaimanTech2](https://github.com/haiman233/HaimanTech2)
